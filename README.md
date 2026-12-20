@@ -1,14 +1,18 @@
 # Emerén Solutions
 
-I build small, open-source Mac utilities that do one job well. Both apps are free forever, with no accounts or analytics.
+I’m Johan Emerén. I build software, automate everyday tasks and experiment with new ways to learn, work and play. Here are a few projects I’ve made public.
+
+## Web
+
+My [browser userscripts](https://github.com/EmerenSolutions/user-scripts) customize sites I use for study, work and fun.
+
+- **Learning Japanese** - [Turn familiar words into Japanese](https://github.com/EmerenSolutions/user-scripts/tree/main/japanese-ui) as you learn them on WaniKani, or [reorder your reviews](https://github.com/EmerenSolutions/user-scripts/tree/main/review-reorder).
+- **Reading and games** - [Trim long gaps in webtoons](https://github.com/EmerenSolutions/user-scripts/tree/main/webtoon-gap-trimmer) or [adjust game speed by site](https://github.com/EmerenSolutions/user-scripts/tree/main/universal-speed).
+- **Salesforce** - [Dismiss recurring connection warnings](https://github.com/EmerenSolutions/user-scripts/tree/main/salesforce-connection-popup) in Lightning App Builder.
 
 ## macOS
 
-| App | What it does | Requirements |
-| --- | --- | --- |
-| [Wattcher](https://github.com/EmerenSolutions/Wattcher) | See power input, power use and whether your MacBook is charging, even when plugged in. | Apple silicon MacBook, macOS 14 or later |
-| [Skymra](https://github.com/EmerenSolutions/Skymra) | Warm your display at sunset and restore your original settings after sunrise. | Apple silicon Mac with a built-in display, macOS 27.x |
+- [Wattcher](https://github.com/EmerenSolutions/Wattcher) shows how much power reaches your MacBook, how much it uses and whether the battery is charging.
+- [Skymra](https://github.com/EmerenSolutions/Skymra) warms your display at sunset and restores your original settings after sunrise.
 
-Both apps are in beta. Each project includes screenshots, setup instructions, compatibility notes and source code under the MIT license.
-
-Found something unexpected? [Report a Wattcher issue](https://github.com/EmerenSolutions/Wattcher/issues/new/choose) or [report a Skymra issue](https://github.com/EmerenSolutions/Skymra/issues/new/choose). Please omit serial numbers, personal paths and location details.
+Both Mac apps are in beta, open source and free forever. They work locally without accounts or analytics.
