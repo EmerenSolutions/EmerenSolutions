@@ -12,7 +12,7 @@ My [browser userscripts](https://github.com/EmerenSolutions/user-scripts) custom
 
 ## macOS
 
-- [Wattcher](https://github.com/EmerenSolutions/Wattcher) shows how much power reaches your MacBook, how much it uses and whether the battery is charging.
-- [Skymra](https://github.com/EmerenSolutions/Skymra) warms your display at sunset and restores your original settings after sunrise.
+- [Wattcher](https://github.com/EmerenSolutions/Wattcher) shows how much power reaches your MacBook, how much it uses and whether the battery is charging. [Download the stable release](https://github.com/EmerenSolutions/Wattcher/releases/latest).
+- [Skymra](https://github.com/EmerenSolutions/Skymra) (beta) warms your display at sunset and restores your original settings after sunrise.
 
-Both Mac apps are in beta, open source and free forever. They work locally without accounts or analytics.
+Both Mac apps are open source and free forever. They work locally without accounts or analytics.
